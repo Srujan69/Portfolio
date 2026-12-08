@@ -18,5 +18,13 @@ This is a p5.js game where you are a museum curator who has to assemble fossils 
 
 [View code](https://editor.p5js.org/srujankodathal/sketches/zOBCZnAs0)
 
+### Culture Jam Game
+A Tactics RPG Game, inspired by the Fire Emblem series & based on colonialism/imperialist history. The game features two Acts, one act here you act as the imperialist force, and the other has you act as the insurgents. 
+
+<iframe src="tactics/index.html"
+        width="100%" style="aspect-ratio: 16 / 9; border:none;" allow="autoplay; fullscreen"></iframe>
+
+[▶ Play full screen](tactics/index.html)
+
 # About Me
-I am a graduate of the UCF Game Design program and am currently pursuing my master's in Digital Media MA. My interests are video games, fantasy worldbuilding, and creatures (real and fictional). I enjoy combining these elements into my work, which usually involves 2D and 3D Art. As of now, I'm just trying to improve as an artist and designer so I can make even cooler things in the future!
+I graduated from the UCF Game Design program and am currently pursuing my MA in Digital Media. My interests are video games, fantasy worldbuilding, and creatures (real and fictional). I enjoy combining these elements in my work, usually through 2D and 3D Art. As of now, I'm trying to improve as an artist and designer so I can make even cooler things in the future!
