@@ -1,5 +1,8 @@
 # Portfolio
 
+# About Me
+I graduated from the UCF Game Design program and am currently pursuing my MA in Digital Media. My interests are video games, fantasy worldbuilding, and creatures (real and fictional). I enjoy combining these elements in my work, usually through 2D and 3D Art. As of now, I'm trying to improve as an artist and designer so I can make even cooler things in the future!
+
 ## Projects
 
 ### Adventure Game
@@ -26,5 +29,4 @@ A Tactics RPG Game, inspired by the Fire Emblem series & based on colonialism/im
 
 [▶ Play full screen](CultureJam_VOICED/TheKingdomAcross/index.html)
 
-# About Me
-I graduated from the UCF Game Design program and am currently pursuing my MA in Digital Media. My interests are video games, fantasy worldbuilding, and creatures (real and fictional). I enjoy combining these elements in my work, usually through 2D and 3D Art. As of now, I'm trying to improve as an artist and designer so I can make even cooler things in the future!
+
