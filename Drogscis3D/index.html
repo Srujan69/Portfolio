@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene background="color: #06121f"
+             fog="type: exponential; color: #06121f; density: 0.06"
+             gltf-model="dracoDecoderPath: https://www.gstatic.com/draco/versioned/decoders/1.5.6/">
+      <a-assets>
+        <a-asset-item id="drogscis" src="models/Drog.glb"></a-asset-item>
+      </a-assets>
+
+      <a-entity gltf-model="#drogscis"
+                position="0 1.6 -3"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear"></a-entity>
+
+      <a-entity light="type: ambient; color: #6f8fb0; intensity: 0.4"></a-entity>
+      <a-entity light="type: directional; color: #ffffff; intensity: 0.9" position="2 4 2"></a-entity>
+      <a-entity light="type: directional; color: #4fc3ff; intensity: 0.8" position="-3 1 -6"></a-entity>
+    </a-scene>
+  </body>
+</html>
