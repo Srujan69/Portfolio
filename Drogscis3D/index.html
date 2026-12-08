@@ -4,19 +4,26 @@
   </head>
   <body>
     <a-scene background="color: #06121f"
-             fog="type: exponential; color: #06121f; density: 0.06"
+             fog="type: exponential; color: #06121f; density: 0.04"
+             renderer="colorManagement: true; toneMapping: ACESFilmic; exposure: 1.2"
              gltf-model="dracoDecoderPath: https://www.gstatic.com/draco/versioned/decoders/1.5.6/">
       <a-assets>
         <a-asset-item id="drogscis" src="models/Drog.glb"></a-asset-item>
       </a-assets>
 
       <a-entity gltf-model="#drogscis"
-                position="0 1.6 -3"
+                position="0 1.6 -4"
+                scale="0.1 0.1 0.1"
                 animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear"></a-entity>
 
-      <a-entity light="type: ambient; color: #6f8fb0; intensity: 0.4"></a-entity>
-      <a-entity light="type: directional; color: #ffffff; intensity: 0.9" position="2 4 2"></a-entity>
-      <a-entity light="type: directional; color: #4fc3ff; intensity: 0.8" position="-3 1 -6"></a-entity>
+      <!-- Very low fill so shadows stay dark -->
+      <a-entity light="type: ambient; color: #ffffff; intensity: 0.15"></a-entity>
+
+      <!-- Strong white key light from above-front -->
+      <a-entity light="type: directional; color: #ffffff; intensity: 2.5" position="3 5 2"></a-entity>
+
+      <!-- Bright cyan rim light from behind to outline the spines -->
+      <a-entity light="type: directional; color: #4fc3ff; intensity: 2" position="-4 2 -8"></a-entity>
     </a-scene>
   </body>
 </html>
