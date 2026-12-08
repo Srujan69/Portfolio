@@ -29,4 +29,12 @@ A Tactics RPG Game, inspired by the Fire Emblem series & based on colonialism/im
 
 [▶ Play full screen](CultureJam_VOICED/TheKingdomAcross/index.html)
 
+### 3D Project
+My 3D Project uses a deep-sea creature head that I sculpted in ZBrush. I gave it material color in Blender, and then used p5 A-frame to give it a colored background and model rotation. 
+
+<iframe src="Drogscis3D/index.html"
+        width="100%" style="aspect-ratio: 16 / 9; border:none;" allow="fullscreen; xr-spatial-tracking"></iframe>
+
+[▶ Open full screen](Drogscis3D/index.html)
+
 
