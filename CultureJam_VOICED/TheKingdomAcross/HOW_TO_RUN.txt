@@ -1,0 +1,20 @@
+THE KINGDOM ACROSS - build v18 (all voice lines)
+
+Run: unzip the folder, then double-click index.html (Chrome or Edge). No install needed.
+Sound starts after your first click or key press (browsers block sound before that).
+
+Controls
+  Mouse / arrows / WASD : move cursor
+  Click / Space / Enter : select, confirm (in dialogue: skip to the next box and cut the voice)
+  Esc / right-click     : cancel (undo a move from the menu)
+  E or End Turn button  : end your phase
+  H                     : show help
+  M                     : mute / unmute
+
+Voice tuning (for testing)
+  Press V during the game to turn tuning on. Every dialogue box then shows its line ID (like 3B.2).
+  While a line is showing:  -  quieter   =  louder   R  replay   C  copy all your changes   V  close
+  Send the copied list (or just the IDs and "louder/quieter") to Claude.
+  You can also edit js/voice.js yourself: add a line such as  '3B.2': 1.2,  under "gain".
+
+Audio files are in assets/audio/ (voice lines are in assets/audio/voice/, named by line ID).
